@@ -42,6 +42,7 @@ PROJECTS = [
     dict(slug="phosem", title="PhoSem", desc="PIN 다이오드 불량 검출 AI", tags="Python  ·  PyTorch"),
     dict(slug="pith", title="pith", desc="STM32 베어메탈 RTOS", tags="C  ·  STM32"),
     dict(slug="quant", title="Quant", desc="PyTorch 모델 양자화 실험", tags="Python  ·  TensorRT"),
+    dict(slug="cos", title="COS", desc="CUDA 영상 처리 파이프라인", tags="C++  ·  CUDA"),
 ]
 
 
